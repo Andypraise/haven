@@ -29,7 +29,7 @@ function ScrollToTop() {
       {visible && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-6 right-6 p-3 rounded-full bg-blue-100 shadow-lg hover:shadow-2xl transition z-50"
+          className="fixed bottom-6 right-9 p-3 rounded-full bg-blue-100 shadow-lg hover:shadow-2xl transition z-50"
         >
           <ChevronUp className="text-purple-800 w-6 h-6" />
         </button>
