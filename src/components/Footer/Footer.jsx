@@ -9,7 +9,7 @@ function Footer() {
   };
 
   return (
-    <div className="bg-[#f1f2f3] ">
+    <div className="bg-[#f1f2f3] w-[100%]">
       <div className="flex flex-col justify-center mt-20 pt-10">
         {/* Top Section */}
         <div className="flex flex-col sm:flex-row justify-center gap-10 sm:gap-70 p-4">
