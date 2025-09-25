@@ -38,7 +38,7 @@ function Contact() {
           <input
             type="text"
             placeholder="Your Name"
-            className="w-[350px] sm:w-[455px] h-[45px] rounded-[5px] p-4 border border-gray-300 bg-white 
+            className="w-[300px] sm:w-[455px] h-[45px] rounded-[5px] p-4 border border-gray-300 bg-white 
              focus:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-black transition mt-2"
           />
           <br /><br />
@@ -48,7 +48,7 @@ function Contact() {
           <input
             type="email"
             placeholder="Your Email"
-            className="w-[350px] sm:w-[455px] h-[47px] rounded-[5px] p-4 border border-gray-300 bg-white 
+            className="w-[300px] sm:w-[455px] h-[47px] rounded-[5px] p-4 border border-gray-300 bg-white 
              focus:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-black transition mt-2"
           />
           <br /><br />
@@ -57,7 +57,7 @@ function Contact() {
           <br />
           <textarea
             placeholder="Your Message"
-            className="w-[350px] sm:w-[455px] h-[200px] rounded-[5px] p-4 resize-none border border-gray-300 bg-white 
+            className="w-[300px] sm:w-[455px] h-[200px] rounded-[5px] p-4 resize-none border border-gray-300 bg-white 
              focus:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-black transition mt-2"
           ></textarea>
 
